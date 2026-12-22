@@ -1,0 +1,28 @@
+{
+  "name": "studentcourseregistration",
+  "version": "1.0.0",
+  "description": "A simple web-based Student Course Registration System\r developed using HTML, CSS, and JavaScript.",
+  "main": "eslint.config.js",
+  "scripts": {
+    "test": "jest --verbose",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YomnaQadah/StudentCourseRegistration.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/YomnaQadah/StudentCourseRegistration/issues"
+  },
+  "homepage": "https://github.com/YomnaQadah/StudentCourseRegistration#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jest": "^30.5.2"
+  }
+}

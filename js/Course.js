@@ -14,3 +14,6 @@ class Course {
     }
 
 }
+if (typeof module !== "undefined") {
+    module.exports = Course;
+}

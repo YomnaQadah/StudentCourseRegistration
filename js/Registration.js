@@ -150,3 +150,6 @@ class Registration {
     }
 
 }
+if (typeof module !== "undefined") {
+    module.exports = Registration;
+}

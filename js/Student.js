@@ -14,3 +14,6 @@ class Student {
     }
 
 }
+if (typeof module !== "undefined") {
+    module.exports = Student;
+}
